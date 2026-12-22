@@ -5,7 +5,6 @@ colab jupyter notebooks to try out some AI models
 - Chinese → Vietnamese web-novel translation using NMT [![Open in Colab][colab-badge]][colab-nmt] [![Open in Kaggle][kaggle-badge]][kaggle-nmt]
 - text generation playground [![Open in Colab][colab-badge]][colab-transformers] [![Open in Kaggle][kaggle-badge]][kaggle-transformers]
 - translation using Gemma 4 in gguf [![Open in Colab][colab-badge]][colab-gguf] [![Open in Kaggle][kaggle-badge]][kaggle-gguf]
-- translation using Gemma 4 in exl3 [![Open in molab][molab-badge]][molab-exl3]
 
 useful commands:
 - check gpu: `nvidia-smi`
@@ -25,6 +24,3 @@ useful commands:
 [kaggle-nmt]: <https://www.kaggle.com/kernels/welcome?src=https://github.com/phineas-pta/gg_colab_AI_playground/blob/main/dichNMT.ipynb>
 [kaggle-transformers]: <https://www.kaggle.com/kernels/welcome?src=https://github.com/phineas-pta/gg_colab_AI_playground/blob/main/dichLLM_transformers.ipynb>
 [kaggle-gguf]: <https://www.kaggle.com/kernels/welcome?src=https://github.com/phineas-pta/gg_colab_AI_playground/blob/main/dichLLM_gguf.ipynb>
-
-[molab-badge]: <https://marimo.io/molab-shield.svg>
-[molab-exl3]: <https://molab.marimo.io/github/phineas-pta/gg_colab_AI_playground/blob/main/dichLLM_exl3.py>
